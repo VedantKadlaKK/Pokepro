@@ -20,3 +20,7 @@ Settings > Pages > Deploy from a branch > main > /(root) > Save. Use the publish
 
 ## Local preview
 Open index.html, or run `python -m http.server 8080` in the extracted folder and visit http://localhost:8080. Copy buttons work best on HTTPS or localhost.
+
+## Yellow theme and screenshot replacement
+The default theme is yellow (#FFD633) and charcoal; winter retains ice blue. All showcase files go in `assets/showcase/`. Replace `logo.png`, `battle-hero.png`, `catching.png`, `battle.png`, `profile.png`, and `winter-event.png` with your own PNGs using the same filenames. The bundled battle and catching pictures are illustrative composites of existing game assets; profile/event are sample previews. Update the hero caption in index.html when replacing it with a real screenshot. Keep logo square, and preserve the natural aspect ratio of screenshots.
+Optional files: `marketplace.png`, `breeding.png`, `quests.png`, `auction.png`, `trading.png`, `pokedex.png`. Upload them into the same folder and add their exact filenames to the `showcaseImages` array in config.js, e.g. `["marketplace.png", "auction.png"]`. These panels appear when the images load. No optional panels display with missing files. Crop/redact personal data and verify publication rights before uploading.
