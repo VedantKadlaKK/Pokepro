@@ -1,0 +1,2 @@
+/* An optional screenshot never leaves a broken image on the page. */
+(()=>{'use strict';document.querySelectorAll('[data-ball-art]').forEach(figure=>{const img=figure.querySelector('img'),fallback=figure.querySelector('.art-fallback');if(!img||!fallback)return;img.addEventListener('load',()=>{img.hidden=false;fallback.hidden=true},{once:true});img.addEventListener('error',()=>{img.hidden=true;fallback.hidden=false},{once:true});img.src='assets/showcase/pokeballs.png';});})();
